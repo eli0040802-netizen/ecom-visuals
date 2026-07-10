@@ -24,6 +24,8 @@ Use:
 - brand advertising visual
 - not a technical manual
 - not a low-end infographic
+- background stays quiet and secondary
+- product remains the first visual focus
 
 ## Product Consistency Phrases
 
@@ -41,6 +43,25 @@ Use:
 - show the actual physical structure
 - not a generic icon
 - not an abstract texture
+
+## Craftsmanship Detail Phrases
+
+Use:
+- ultra-high-definition product close-up
+- premium craftsmanship detail
+- show finish, layering, and edge quality clearly
+- render transparent plastic, brushed stainless steel, matte powder coating, and molded parts separately
+- emphasize fit, finish, and assembly precision
+- crop to the upper product region for stronger material focus
+
+## Lifestyle Balance Phrases
+
+Use:
+- supporting props remain soft and secondary
+- background must not compete with the product
+- keep the environment low contrast and slightly blurred
+- maintain clear product dominance
+- leave quiet space around the subject
 
 ## Dimension Marking Phrases
 
@@ -81,3 +102,6 @@ Use as needed:
 - no distorted product
 - no changed product structure
 - no cluttered background
+- no bright background stealing attention
+- no over-detailed props
+- no large hand dominating the composition

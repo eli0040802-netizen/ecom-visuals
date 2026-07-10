@@ -34,6 +34,7 @@ Use these modules when creating or rewriting prompts:
 - Prefer real detail zooms over generic icons.
 - Prefer short keyword copy over long explanatory sentences.
 - Keep product first, supporting props second, annotations third, text fourth unless the image is explicitly a spec sheet.
+- Treat lifestyle props and background atmosphere as support only; they must never outrank the product.
 - Avoid technical-manual, engineering-diagram, low-price marketplace infographic, and cluttered icon-heavy styles unless the user asks for them.
 
 ## Output Preferences
@@ -47,6 +48,7 @@ When the user asks for a prompt, provide:
 - A textless/manual-layout variant when exact typography, dimensions, or spelling matters.
 - A negative prompt or negative constraints block when the generation model supports it.
 - A short risk note for exact text, size lines, product consistency, or layout precision.
+- A note when background props, city views, gym gear, desk items, or hands should be weakened to protect product focus.
 
 ## Delivery Format
 

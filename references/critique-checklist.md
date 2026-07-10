@@ -42,6 +42,13 @@ Use this checklist when reviewing an existing e-commerce visual.
 - Do props or atmosphere steal attention from the product?
 - Does the image feel like a brand page rather than an instruction sheet?
 
+## Lifestyle Specific
+
+- In office scenes, does the desk feel premium and calm rather than staged and cluttered?
+- In commute scenes, is the bottle stronger than the city view, dashboard, and hand?
+- In gym scenes, do fitness props support the story without becoming the hero?
+- In craftsmanship close-ups, is the material layering clearer than the overall silhouette?
+
 ## Common Fixes
 
 - Reduce product scale if it crushes the layout.
@@ -50,3 +57,5 @@ Use this checklist when reviewing an existing e-commerce visual.
 - Shorten copy to keywords.
 - Weaken background props.
 - Move exact text and measurement marks to manual post-editing.
+- Reduce city views, steam, laptop presence, gym gear, or hand prominence when they rival the product.
+- Use upper-product crops for craftsmanship images when full-product framing dilutes detail.

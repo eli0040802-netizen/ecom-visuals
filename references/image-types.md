@@ -64,6 +64,24 @@ Use for:
 - durability
 - BPA-free material cues
 
+## Craftsmanship Detail Image
+
+Use for ultra-close product detail where the selling point is finish, layering, transparency, edge quality, machining, fit, or assembly precision.
+
+Good cues:
+- upper product crop only
+- macro or near-macro product framing
+- cup rim, lid edge, metal band, texture, hinge, or handle join rendered sharply
+- background kept plain and silent
+- no scene props unless explicitly necessary
+
+Use for:
+- cup mouth and lid finish
+- powder coating texture
+- stainless steel ring
+- transparent lid edge
+- fit-and-finish showcase
+
 ## Size And Capacity Image
 
 Use for capacity perception or sizing. Prefer familiar premium reference objects over cheap props.
@@ -117,6 +135,59 @@ Use for:
 - outdoor
 - kitchen
 - morning routine
+
+### Office / Workday
+
+Use for:
+- desk hydration
+- all-day capacity
+- premium workspace fit
+
+Good cues:
+- modern desk
+- laptop as soft support prop
+- window light
+- clean desk styling
+- calm work rhythm
+
+### Commute / Car
+
+Use for:
+- cup holder fit
+- one-handed access
+- leak-resistant reassurance
+- ergonomic carry
+
+Good cues:
+- clean car interior
+- muted dashboard
+- blurred city outside
+- soft morning light
+- optional hand, but clearly secondary
+
+Watch for:
+- city view becoming too bright
+- dashboard or center console stealing focus
+- hand becoming the second main subject
+
+### Gym / Recovery
+
+Use for:
+- workout hydration
+- post-training recovery
+- durable steel construction
+- large capacity
+
+Good cues:
+- refined gym or training area
+- limited premium fitness props
+- cool, clean light
+- slight recovery atmosphere
+
+Watch for:
+- cluttered equipment
+- cheap fitness-ad look
+- props overtaking the bottle
 
 ## Comparison Image
 

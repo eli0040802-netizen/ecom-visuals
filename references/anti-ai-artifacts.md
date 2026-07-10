@@ -12,6 +12,8 @@ Use this when the image should look commercially designed rather than AI-generat
 - Props become too sharp, too large, or too visually important.
 - Text blocks are too large, centered randomly, or inconsistent.
 - Materials look plastic when they should be metal, glass, ceramic, fabric, or powder-coated steel.
+- Window views, skyline shapes, gym props, or desk accessories become brighter or more contrasty than the product.
+- Hands or bodies turn into the emotional center instead of the product.
 
 ## Fix Patterns
 
@@ -24,6 +26,10 @@ Use:
 - weaken background props
 - place comparison objects behind or slightly out of focus
 - keep product first in visual hierarchy
+- lower background contrast
+- soften exterior city light
+- reduce hand size and brightness
+- simplify the scene when material detail is the real story
 
 ## Text Strategy
 
