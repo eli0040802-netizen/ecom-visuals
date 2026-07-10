@@ -1,0 +1,4 @@
+interface:
+  display_name: "Ecom Visuals"
+  short_description: "Create premium e-commerce image prompts and critiques."
+  default_prompt: "Use ecom-visuals to design a premium Amazon A+ image prompt for this product."
