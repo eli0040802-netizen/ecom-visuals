@@ -27,6 +27,7 @@ This skill is useful when you need to:
 - critique an existing e-commerce image and improve the next version
 - build reusable prompt templates for different product image types
 - reduce AI-looking artifacts in product visuals
+- plan a coherent multi-image set when the user wants several selling-point, lifestyle, or structure images
 
 ## Core Ideas
 
@@ -40,6 +41,8 @@ The skill uses a repeatable eight-module structure for prompt writing:
 6. Visual hierarchy
 7. Annotation and support elements
 8. Photography, material, and negative constraints
+
+For open-ended requests, it also uses an image-set workflow. “Selling-point images,” “lifestyle images,” or “structure images” are treated as categories that can contain several independent prompts. The skill first assigns each image one dominant message, then keeps the product lock and visual language consistent across the set.
 
 This makes prompts easier to iterate, debug, and reuse across products and image types.
 
@@ -79,10 +82,12 @@ The skill includes focused reference files:
 1. Start from a product reference image or product brief.
 2. Decide the image type.
 3. Lock the non-negotiable product traits.
-4. Build the prompt with the eight-module structure.
-5. Generate an image.
-6. Critique the result.
-7. Tighten composition, hierarchy, props, and constraints for the next version.
+4. Decide whether the deliverable is one image or a multi-image set.
+5. For a set, map each image to one benefit, scene, or structural evidence point.
+6. Build each prompt with the eight-module structure.
+7. Generate an image.
+8. Critique the result.
+9. Tighten composition, hierarchy, props, and constraints for the next version.
 
 For production-grade assets, the skill also encourages a practical split:
 
@@ -97,6 +102,8 @@ Example prompts you can give Codex:
 - `Use ecom-visuals to critique this product image and rewrite it as a stronger gym recovery scene.`
 - `Use ecom-visuals to create a size and capacity prompt with restrained dimension lines.`
 - `Use ecom-visuals to turn this rough idea into a reusable modular prompt template.`
+- `Use ecom-visuals to plan a complete wireless-earbud image set with selling points, lifestyle scenes, and structure details.`
+- `Use ecom-visuals to create several independent prompts for office, commute, gym, and travel scenes.`
 
 ## Repository Structure
 

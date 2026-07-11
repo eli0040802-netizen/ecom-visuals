@@ -8,11 +8,29 @@ description: Create, critique, and refine premium e-commerce image prompts for A
 ## Core Workflow
 
 1. Determine the input mode: reference-product, concept-only, iteration/critique, or template-building. See `references/input-contract.md` when input clarity matters.
-2. Identify the image type: hero, feature benefit, detail zoom, material construction, size and capacity, specification, lifestyle, comparison, package contents, or platform-specific A+ module.
-3. Preserve product identity before styling: shape, structure, proportions, material, color, handle, lid, opening mechanism, packaging, and all non-negotiable details.
-4. Write or revise the prompt with the eight-module structure below.
-5. Prefer premium brand-page language over low-end infographic language.
-6. Flag unstable AI tasks, especially exact text, measurement lines, arrows, and connector lines. Suggest manual post-editing for precision-critical typography or dimension marks.
+2. Decide whether the request is for one image or an image set. If the user says the number of selling-point images, lifestyle images, or structure images is unrestricted, interpret that as permission to plan multiple complementary images.
+3. Identify the image type for every planned image: hero, feature benefit, detail zoom, material construction, size and capacity, specification, lifestyle, comparison, package contents, or platform-specific A+ module.
+4. Preserve product identity before styling: shape, structure, proportions, material, color, handle, lid, opening mechanism, packaging, and all non-negotiable details.
+5. Write or revise each image prompt with the eight-module structure below. Keep one dominant message per image so the set remains scannable.
+6. Prefer premium brand-page language over low-end infographic language.
+7. Flag unstable AI tasks, especially exact text, measurement lines, arrows, and connector lines. Suggest manual post-editing for precision-critical typography or dimension marks.
+
+## Image Set Planning
+
+When a product image request is open-ended, first build a small image-set plan before writing prompts. Do not force every benefit into one crowded image.
+
+- Selling-point set: split major benefits into separate images when they require different visual evidence. For example, a wireless earbud set may include battery or charging, sound or call quality, comfort, and portability.
+- Lifestyle set: propose multiple independent scenes when they represent different user moments. Common variants include office or study, commute, gym or training, travel, home, outdoor, and evening relaxation. Each scene needs its own complete prompt.
+- Structure and material set: split physical evidence by view or function. Useful variants include overall structure, exploded or semi-transparent construction, close-up material detail, controls or ports, fit and finish, and charging case or accessory layout.
+- Keep the set coherent: reuse the same product lock, visual language, lighting logic, color direction, and typography rules while changing only the message, scene, and composition required by each image.
+- Make the number of images proportional to the product and the available evidence. A practical default is 3-5 lifestyle or selling-point images and 2-4 structure or material images, but do not invent unsupported features.
+
+For an image-set request, deliver:
+
+1. A short series plan with image number, image type, core message, and suggested scene or evidence.
+2. One complete, standalone prompt for each image. Every prompt must remain usable when copied independently.
+3. One shared product-consistency block and one shared negative-constraint block, followed by image-specific details when that makes the set easier to reuse.
+4. A brief note identifying which text, dimension marks, connector lines, or technical diagrams should be finished manually.
 
 ## Eight Modules
 

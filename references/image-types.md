@@ -2,6 +2,18 @@
 
 Use this as the image-type template layer. Pick one primary type before writing the prompt, then adapt composition, text, annotation, and risk notes to that type.
 
+## Image Set Rule
+
+Use this reference at both the individual-image level and the series level. When the user does not limit the number of images, plan a coherent set instead of combining unrelated messages into one frame.
+
+Recommended set logic:
+
+- One image, one dominant message.
+- One selling point can become one image when its evidence needs a dedicated close-up, comparison, or atmosphere.
+- One lifestyle scene should represent one user moment, such as office, commute, gym, travel, home, or outdoor use.
+- One structure image should explain one view or construction idea, such as overall parts, internal layers, controls, material, or charging case.
+- Keep product identity and brand language consistent across the whole set.
+
 ## Hero Image
 
 Use for the primary product impression. Keep product complete, clear, and dominant. Avoid too much copy.
@@ -34,6 +46,8 @@ Use for:
 - one-handed use
 - portability
 
+For a multi-image selling-point set, assign each image a single primary benefit. A second supporting benefit is allowed only when it is visually demonstrated by the same product detail or scene.
+
 ## Detail Zoom Image
 
 Use when a feature lives in a small physical structure: lid, straw, handle, gasket, zipper, pump, seam, button, texture.
@@ -63,6 +77,15 @@ Use for:
 - coating
 - durability
 - BPA-free material cues
+
+For products such as wireless earbuds, suitable structure or construction variants include:
+
+- overall component relationship: left earbud, right earbud, and charging case
+- acoustic or control detail: touch area, microphone opening, speaker grille, or stem
+- charging construction: case hinge, charging contacts, USB-C port, or indicator light
+- material and fit: silicone ear tip, glossy shell, seam, edge, and assembly precision
+
+Do not invent internal electronics, drivers, battery cells, waterproof ratings, or technical architecture unless the user provides evidence for them.
 
 ## Craftsmanship Detail Image
 
@@ -135,6 +158,8 @@ Use for:
 - outdoor
 - kitchen
 - morning routine
+
+When the user asks for lifestyle images without a fixed count, propose several scenes that show distinct use moments. Do not repeat the same composition with minor prop changes. Each scene should have a different user action, environment, and commercial reason to exist.
 
 ### Office / Workday
 
